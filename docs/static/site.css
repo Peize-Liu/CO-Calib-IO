@@ -137,11 +137,47 @@ a {
   font-weight: 620;
 }
 
+.hero-authors {
+  max-width: 760px;
+  margin-top: 18px;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.author-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin: 0;
+  font-size: clamp(15px, 1.55vw, 19px);
+  line-height: 1.35;
+  font-weight: 760;
+}
+
+.author-list span {
+  white-space: nowrap;
+}
+
+.hero-authors sup {
+  font-size: 0.62em;
+  line-height: 0;
+}
+
+.author-affiliation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  margin: 7px 0 0;
+  color: rgba(255, 255, 255, 0.70);
+  font-size: 12px;
+  line-height: 1.45;
+  font-weight: 620;
+}
+
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
-  margin-top: 28px;
+  margin-top: 24px;
 }
 
 .hero-actions a,
