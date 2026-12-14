@@ -773,13 +773,13 @@ class RigView {
 
   drawFrustum(project, camera, color, size) {
     const c = camera.position;
-    const xDown = camera.axes.X, yRight = camera.axes.Y, zForward = camera.axes.Z;
+    const xRight = camera.axes.X, yDown = camera.axes.Y, zForward = camera.axes.Z;
     const center = vadd(c, vmul(zForward, size * 0.62));
     const corners = [
-      vadd(vadd(center, vmul(yRight, size * 0.74)), vmul(xDown, size * 0.52)),
-      vadd(vadd(center, vmul(yRight, -size * 0.74)), vmul(xDown, size * 0.52)),
-      vadd(vadd(center, vmul(yRight, -size * 0.74)), vmul(xDown, -size * 0.52)),
-      vadd(vadd(center, vmul(yRight, size * 0.74)), vmul(xDown, -size * 0.52)),
+      vadd(vadd(center, vmul(xRight, size * 0.74)), vmul(yDown, size * 0.52)),
+      vadd(vadd(center, vmul(xRight, -size * 0.74)), vmul(yDown, size * 0.52)),
+      vadd(vadd(center, vmul(xRight, -size * 0.74)), vmul(yDown, -size * 0.52)),
+      vadd(vadd(center, vmul(xRight, size * 0.74)), vmul(yDown, -size * 0.52)),
     ];
     for (let i = 0; i < corners.length; i++) {
       this.drawLine(project, c, corners[i], color, 1.25, 0.76);
